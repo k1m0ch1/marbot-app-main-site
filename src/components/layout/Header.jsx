@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Menu, X, Globe } from "lucide-react";
+import { markLanguageChosen } from "../../i18n/geoLang";
 
 const LOGIN_URL = "https://login.marbot.app";
 const REGISTER_URL = "https://marbot.app/register";
@@ -34,6 +35,7 @@ export default function Header() {
 
   const toggleLang = () => {
     const next = i18n.language === "id" ? "en" : "id";
+    markLanguageChosen(); // an explicit choice beats the geo-IP default
     i18n.changeLanguage(next);
   };
 

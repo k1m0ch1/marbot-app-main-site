@@ -1,22 +1,25 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { applyGeoLanguage, hasChosenLanguage, markLanguageChosen } from "../../i18n/geoLang";
 
-// Separate from i18nextLng — that key is written by i18next auto-detector on every load
-// even when the user has never explicitly picked a language.
-const CHOSEN_KEY = "marbot_lang_chosen";
-
+// First visit: pick the language from the visitor's country (Indonesia -> ID,
+// elsewhere -> EN). The dialog only asks when the country can't be detected.
+// Visitors can still switch any time with the header toggle.
 export default function LanguageDialog() {
   const { i18n } = useTranslation();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    if (!localStorage.getItem(CHOSEN_KEY)) {
-      setVisible(true);
-    }
-  }, []);
+    if (hasChosenLanguage()) return;
+    let alive = true;
+    applyGeoLanguage(i18n).then((lang) => {
+      if (alive && !lang) setVisible(true);
+    });
+    return () => { alive = false; };
+  }, [i18n]);
 
   function choose(lang) {
-    localStorage.setItem(CHOSEN_KEY, "1");
+    markLanguageChosen();
     i18n.changeLanguage(lang);
     setVisible(false);
   }
