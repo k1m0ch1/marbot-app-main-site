@@ -16,6 +16,7 @@ import PrayerTimes from "../components/home/PrayerTimes";
 import Infaq from "../components/home/Infaq";
 import Gallery from "../components/home/Gallery";
 import DownloadApp from "../components/home/DownloadApp";
+import DemoVideo from "../components/home/DemoVideo";
 
 const LOGIN_URL = "https://login.marbot.app";
 const REGISTER_URL = "https://marbot.app/register";
@@ -125,6 +126,9 @@ export default function Home() {
 
       {/* Prayer Times */}
       <PrayerTimes />
+
+      {/* Demo video */}
+      <DemoVideo />
 
       {/* Features */}
       <section className="bg-white py-20 sm:py-28">

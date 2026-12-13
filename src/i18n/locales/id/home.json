@@ -231,5 +231,12 @@
     ],
     "shotHome": "Tampilan beranda marbot",
     "shotLogin": "Layar login marbot dengan pilihan bahasa"
+  },
+  "demo": {
+    "badge": "Video demo",
+    "title": "Lihat marbot beraksi",
+    "subtitle": "Mencatat zakat fitrah, menyalurkan ke asnaf, buku kas, dashboard web untuk bendahara, dan hak akses pengurus, direkam langsung di HP dan laptop sungguhan.",
+    "play": "Putar video demo marbot",
+    "caption": "2:39 · Narasi bahasa Inggris dengan subtitle"
   }
 }

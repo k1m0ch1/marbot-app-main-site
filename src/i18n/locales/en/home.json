@@ -231,5 +231,12 @@
     ],
     "shotHome": "marbot home screen",
     "shotLogin": "marbot login screen with language switch"
+  },
+  "demo": {
+    "badge": "Demo video",
+    "title": "See marbot in action",
+    "subtitle": "Recording zakat fitrah, distributing to the asnaf, the finance ledger, the web dashboard for the treasurer and staff permissions, all recorded live on a real phone and laptop.",
+    "play": "Play the marbot demo video",
+    "caption": "2:39 · English narration with subtitles"
   }
 }

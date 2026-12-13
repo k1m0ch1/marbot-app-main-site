@@ -1,10 +1,11 @@
 import { useTranslation } from "react-i18next";
 import { Download, Smartphone, Languages, ShieldCheck, WifiOff } from "lucide-react";
 
-// Public APK on Cloudflare R2 (the GitHub repo is private). "latest" always
-// points at the newest release; the versioned file is immutable.
-export const APK_URL = "https://assets.marbot.app/apk/marbot-latest.apk";
-export const APK_VERSION = "0.7.0";
+// Public APK on Cloudflare R2 (the GitHub repo is private). Link the immutable,
+// versioned file: a new release = a new URL, so the CDN can never serve a stale
+// build (marbot-latest.apk is kept for old links). Bump both on every release.
+export const APK_VERSION = "0.7.1";
+export const APK_URL = `https://assets.marbot.app/apk/marbot-${APK_VERSION}.apk`;
 
 const points = [
   { icon: Languages, key: "bilingual" },
