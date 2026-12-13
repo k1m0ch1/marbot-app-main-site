@@ -2,21 +2,11 @@ import { useState, useCallback } from "react";
 import { useTranslation } from "react-i18next";
 import { Instagram, ExternalLink, X, ChevronLeft, ChevronRight, Monitor, Smartphone } from "lucide-react";
 
-const WEB_SCREENSHOTS = [
-  { src: "/app/web-ss-1.png" },
-  { src: "/app/web-ss-2.png" },
-  { src: "/app/web-ss-3.png" },
-  { src: "/app/web-ss-4.png" },
-  { src: "/app/web-ss-5-menu.png" },
-];
-
-const MOBILE_SCREENSHOTS = [
-  { src: "/app/4.jpeg?v=2" },
-  { src: "/app/6.jpeg?v=2" },
-  { src: "/app/3.jpeg?v=2" },
-  { src: "/app/5.jpeg?v=2" },
-  { src: "/app/2.jpeg?v=2" },
-];
+// Current app (v0.7) and web dashboard, captured from production (demo masjid "miniatur").
+// Each set exists in English and Indonesian; the gallery follows the site language.
+const WEB_KEYS = ["dashboard", "members", "finance", "summary", "ziswaf"];
+const MOBILE_KEYS = ["home", "members", "finance", "ziswaf", "qurban"];
+const shot = (kind, key, lang) => ({ src: `/app/v3/${kind}-${key}-${lang === "id" ? "id" : "en"}.webp` });
 
 function Lightbox({ images, labels, current, onClose, onPrev, onNext }) {
   return (
@@ -73,7 +63,8 @@ function Lightbox({ images, labels, current, onClose, onPrev, onNext }) {
 }
 
 export default function Gallery() {
-  const { t } = useTranslation("home");
+  const { t, i18n } = useTranslation("home");
+  const lang = i18n.language?.startsWith("id") ? "id" : "en";
   const webItems = t("gallery.items", { returnObjects: true });
   const mobileItems = t("gallery.mobileItems", { returnObjects: true });
 
@@ -81,7 +72,7 @@ export default function Gallery() {
   const [lightboxIdx, setLightboxIdx] = useState(-1);
 
   const isWeb = tab === "web";
-  const screenshots = isWeb ? WEB_SCREENSHOTS : MOBILE_SCREENSHOTS;
+  const screenshots = (isWeb ? WEB_KEYS : MOBILE_KEYS).map((k) => shot(isWeb ? "web" : "mobile", k, lang));
   const items = isWeb ? webItems : mobileItems;
 
   const images = items.map((_, i) => screenshots[i % screenshots.length].src);
@@ -141,7 +132,7 @@ export default function Gallery() {
                 key={item.label}
                 onClick={() => open(i)}
                 className={`group relative overflow-hidden rounded-2xl bg-gray-100 shadow-md transition-shadow hover:shadow-lg cursor-pointer text-left ${
-                  isWeb ? "aspect-[4/3]" : "aspect-[9/19.5]"
+                  isWeb ? "aspect-[16/10]" : "aspect-[9/19.5]"
                 }`}
               >
                 <img

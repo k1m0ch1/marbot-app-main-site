@@ -144,46 +144,46 @@
     "tabMobile": "Mobile App",
     "items": [
       {
-        "label": "Financial Dashboard",
-        "desc": "Cash summary, income & expenses overview"
+        "label": "Dashboard",
+        "desc": "Members, monthly cash flow and account balances at a glance"
       },
       {
-        "label": "Congregation Management",
-        "desc": "Complete data of all congregation members"
+        "label": "Congregation",
+        "desc": "Every member with status, address and phone, searchable"
       },
       {
-        "label": "Transactions & Records",
-        "desc": "Daily income and expense tracking"
+        "label": "Transactions",
+        "desc": "Every income and expense, with source and category"
       },
       {
-        "label": "Mosque Settings",
-        "desc": "Mosque profile, bank accounts, and staff"
+        "label": "Monthly Summary",
+        "desc": "Income vs expense and account balances per month"
       },
       {
-        "label": "Mobile Navigation",
-        "desc": "Access all features from your smartphone"
+        "label": "ZISWAF",
+        "desc": "Zakat, infaq, sedekah and waqf per donor and type"
       }
     ],
     "mobileItems": [
       {
-        "label": "Home Dashboard",
-        "desc": "Finance overview, recent members & upcoming events"
+        "label": "Home",
+        "desc": "Balance, upcoming events and newest members"
       },
       {
-        "label": "Congregation List",
-        "desc": "Browse and search all mosque members"
+        "label": "Congregation",
+        "desc": "Search and filter members in one tap"
       },
       {
-        "label": "Finance & Transactions",
-        "desc": "Track income and expenses with date filters"
+        "label": "Finance",
+        "desc": "Net balance and accounts in full amounts"
       },
       {
-        "label": "Events Management",
-        "desc": "Create and manage mosque activities"
+        "label": "ZISWAF",
+        "desc": "Collected, distributed and remaining at a glance"
       },
       {
-        "label": "More Features",
-        "desc": "ZISWAF, Qurban, Inventory, Tasks & Settings"
+        "label": "Qurban",
+        "desc": "Participants, animals and distribution for Eid al-Adha"
       }
     ],
     "followInstagram": "Follow @marbot.app on Instagram",

@@ -144,46 +144,46 @@
     "tabMobile": "Aplikasi Mobile",
     "items": [
       {
-        "label": "Dashboard Keuangan",
-        "desc": "Ringkasan kas, pemasukan & pengeluaran masjid"
+        "label": "Dashboard",
+        "desc": "Jamaah, arus kas bulanan dan saldo akun dalam satu layar"
       },
       {
-        "label": "Manajemen Jamaah",
-        "desc": "Data lengkap seluruh anggota jamaah"
+        "label": "Data Jamaah",
+        "desc": "Semua jamaah lengkap dengan status, alamat dan telepon"
       },
       {
-        "label": "Transaksi & Pencatatan",
-        "desc": "Pencatatan pemasukan dan pengeluaran harian"
+        "label": "Transaksi",
+        "desc": "Setiap pemasukan dan pengeluaran, lengkap dengan sumber dan kategori"
       },
       {
-        "label": "Pengaturan Masjid",
-        "desc": "Profil masjid, rekening bank, dan pengurus"
+        "label": "Ringkasan Bulanan",
+        "desc": "Pemasukan vs pengeluaran dan saldo akun per bulan"
       },
       {
-        "label": "Navigasi Mobile",
-        "desc": "Akses semua fitur dari smartphone Anda"
+        "label": "ZISWAF",
+        "desc": "Zakat, infaq, sedekah dan wakaf per donatur dan jenis"
       }
     ],
     "mobileItems": [
       {
         "label": "Beranda",
-        "desc": "Ringkasan keuangan, jamaah terbaru & kegiatan mendatang"
+        "desc": "Saldo, kegiatan mendatang dan jamaah terbaru"
       },
       {
-        "label": "Daftar Jamaah",
-        "desc": "Lihat dan cari seluruh anggota jamaah masjid"
+        "label": "Jamaah",
+        "desc": "Cari dan filter jamaah dalam satu sentuhan"
       },
       {
-        "label": "Keuangan & Transaksi",
-        "desc": "Catat pemasukan dan pengeluaran dengan filter tanggal"
+        "label": "Keuangan",
+        "desc": "Saldo bersih dan akun dengan nominal lengkap"
       },
       {
-        "label": "Manajemen Kegiatan",
-        "desc": "Buat dan kelola kegiatan masjid"
+        "label": "ZISWAF",
+        "desc": "Terkumpul, tersalurkan dan sisa dalam sekilas"
       },
       {
-        "label": "Fitur Lainnya",
-        "desc": "ZISWAF, Qurban, Inventaris, Tugas & Pengaturan"
+        "label": "Qurban",
+        "desc": "Peserta, hewan dan distribusi untuk Idul Adha"
       }
     ],
     "followInstagram": "Ikuti @marbot.app di Instagram",
