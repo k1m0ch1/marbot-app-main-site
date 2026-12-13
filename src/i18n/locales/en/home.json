@@ -8,21 +8,48 @@
     "noCreditCard": "No credit card · No time limit · No ads"
   },
   "stats": {
-    "free": { "value": "100%", "label": "Free" },
-    "unlimited": { "value": "∞", "label": "Unlimited" },
-    "anytime": { "value": "24/7", "label": "Access Anytime" }
+    "free": {
+      "value": "100%",
+      "label": "Free"
+    },
+    "unlimited": {
+      "value": "∞",
+      "label": "Unlimited"
+    },
+    "anytime": {
+      "value": "24/7",
+      "label": "Access Anytime"
+    }
   },
   "features": {
     "badge": "Complete Features",
     "title": "Everything Mosque Administrators Need",
     "subtitle": "From financial tracking to congregation management, all in one platform.",
     "list": {
-      "congregation": { "title": "Congregation Management", "desc": "Complete congregation data, family, roles (imam, muezzin, marbot, treasurer), and skills." },
-      "finance": { "title": "Finance & ZISWAF", "desc": "Cash recording, budgets, zakat, infaq, sadaqah, waqf — compliant with PSAK 109." },
-      "events": { "title": "Events & Activities", "desc": "15 activity types, automatic recurring, registration, and attendance tracking." },
-      "reports": { "title": "Automatic Reports", "desc": "Print monthly cash reports, ZIS PSAK 109, and qurban distribution in PDF format." },
-      "broadcast": { "title": "WhatsApp Broadcast", "desc": "Send announcements, bills, and reminders to congregation via WhatsApp — automatically." },
-      "security": { "title": "Secure & Private", "desc": "Each mosque has a separate database. Data is never mixed with other mosques." }
+      "congregation": {
+        "title": "Congregation Management",
+        "desc": "Complete congregation data, family, roles (imam, muezzin, marbot, treasurer), and skills."
+      },
+      "finance": {
+        "title": "Finance & ZISWAF",
+        "desc": "Cash recording, budgets, zakat, infaq, sadaqah, waqf — compliant with PSAK 109."
+      },
+      "events": {
+        "title": "Events & Activities",
+        "desc": "15 activity types, automatic recurring, registration, and attendance tracking."
+      },
+      "reports": {
+        "title": "Automatic Reports",
+        "desc": "Print monthly cash reports, ZIS PSAK 109, and qurban distribution in PDF format."
+      },
+      "broadcast": {
+        "title": "WhatsApp Broadcast",
+        "desc": "Send announcements, bills, and reminders to congregation via WhatsApp — automatically."
+      },
+      "security": {
+        "title": "Secure & Private",
+        "desc": "Each mosque has a separate database. Data is never mixed with other mosques."
+      }
     },
     "viewAll": "View All Features"
   },
@@ -33,15 +60,27 @@
     "list": {
       "chairman": {
         "role": "DKM Chairman",
-        "points": ["Monitor finance in real-time", "Transparent reports to congregation", "Complete audit trail"]
+        "points": [
+          "Monitor finance in real-time",
+          "Transparent reports to congregation",
+          "Complete audit trail"
+        ]
       },
       "treasurer": {
         "role": "Treasurer",
-        "points": ["Automatic recording", "PSAK 109 reports ready to print", "Approval workflow"]
+        "points": [
+          "Automatic recording",
+          "PSAK 109 reports ready to print",
+          "Approval workflow"
+        ]
       },
       "secretary": {
         "role": "Secretary",
-        "points": ["Structured congregation data", "Digital documents & letters", "Broadcast announcements"]
+        "points": [
+          "Structured congregation data",
+          "Digital documents & letters",
+          "Broadcast announcements"
+        ]
       }
     }
   },
@@ -50,9 +89,18 @@
     "title": "3 Easy Steps",
     "subtitle": "No technical skills required. Start managing your mosque in minutes.",
     "list": {
-      "register": { "title": "Register Free", "desc": "Create your account and mosque in 2 minutes. No credit card needed." },
-      "addCongregation": { "title": "Add Congregation", "desc": "Enter congregation data or import from existing spreadsheets." },
-      "startManaging": { "title": "Start Managing", "desc": "Track finance, create events, and broadcast to congregation." }
+      "register": {
+        "title": "Register Free",
+        "desc": "Create your account and mosque in 2 minutes. No credit card needed."
+      },
+      "addCongregation": {
+        "title": "Add Congregation",
+        "desc": "Enter congregation data or import from existing spreadsheets."
+      },
+      "startManaging": {
+        "title": "Start Managing",
+        "desc": "Track finance, create events, and broadcast to congregation."
+      }
     }
   },
   "ctaSection": {
@@ -73,7 +121,20 @@
       "Maghrib": "Maghrib",
       "Isha": "Isha"
     },
-    "hijriMonths": ["Muharram","Safar","Rabi al-Awwal","Rabi al-Thani","Jumada al-Awwal","Jumada al-Thani","Rajab","Sha'ban","Ramadan","Shawwal","Dhu al-Qi'dah","Dhu al-Hijjah"]
+    "hijriMonths": [
+      "Muharram",
+      "Safar",
+      "Rabi al-Awwal",
+      "Rabi al-Thani",
+      "Jumada al-Awwal",
+      "Jumada al-Thani",
+      "Rajab",
+      "Sha'ban",
+      "Ramadan",
+      "Shawwal",
+      "Dhu al-Qi'dah",
+      "Dhu al-Hijjah"
+    ]
   },
   "gallery": {
     "badge": "Documentation",
@@ -82,18 +143,48 @@
     "tabWeb": "Web Dashboard",
     "tabMobile": "Mobile App",
     "items": [
-      { "label": "Financial Dashboard", "desc": "Cash summary, income & expenses overview" },
-      { "label": "Congregation Management", "desc": "Complete data of all congregation members" },
-      { "label": "Transactions & Records", "desc": "Daily income and expense tracking" },
-      { "label": "Mosque Settings", "desc": "Mosque profile, bank accounts, and staff" },
-      { "label": "Mobile Navigation", "desc": "Access all features from your smartphone" }
+      {
+        "label": "Financial Dashboard",
+        "desc": "Cash summary, income & expenses overview"
+      },
+      {
+        "label": "Congregation Management",
+        "desc": "Complete data of all congregation members"
+      },
+      {
+        "label": "Transactions & Records",
+        "desc": "Daily income and expense tracking"
+      },
+      {
+        "label": "Mosque Settings",
+        "desc": "Mosque profile, bank accounts, and staff"
+      },
+      {
+        "label": "Mobile Navigation",
+        "desc": "Access all features from your smartphone"
+      }
     ],
     "mobileItems": [
-      { "label": "Home Dashboard", "desc": "Finance overview, recent members & upcoming events" },
-      { "label": "Congregation List", "desc": "Browse and search all mosque members" },
-      { "label": "Finance & Transactions", "desc": "Track income and expenses with date filters" },
-      { "label": "Events Management", "desc": "Create and manage mosque activities" },
-      { "label": "More Features", "desc": "ZISWAF, Qurban, Inventory, Tasks & Settings" }
+      {
+        "label": "Home Dashboard",
+        "desc": "Finance overview, recent members & upcoming events"
+      },
+      {
+        "label": "Congregation List",
+        "desc": "Browse and search all mosque members"
+      },
+      {
+        "label": "Finance & Transactions",
+        "desc": "Track income and expenses with date filters"
+      },
+      {
+        "label": "Events Management",
+        "desc": "Create and manage mosque activities"
+      },
+      {
+        "label": "More Features",
+        "desc": "ZISWAF, Qurban, Inventory, Tasks & Settings"
+      }
     ],
     "followInstagram": "Follow @marbot.app on Instagram",
     "tryDashboard": "Try Dashboard Now",
@@ -105,11 +196,40 @@
     "title": "Donate to marbot.app Program",
     "subtitle": "marbot.app is 100% free for all mosques. Help us keep running and building new features through your donation — every rupiah is a sadaqah jariyah for the prosperity of mosques.",
     "uses": [
-      { "title": "Server Operations", "desc": "Hosting and infrastructure costs to serve thousands of mosques across Indonesia." },
-      { "title": "Feature Development", "desc": "Building new features that make mosque administrators' work even easier." },
-      { "title": "User Support", "desc": "A support team ready to help every mosque use the platform effectively." }
+      {
+        "title": "Server Operations",
+        "desc": "Hosting and infrastructure costs to serve thousands of mosques across Indonesia."
+      },
+      {
+        "title": "Feature Development",
+        "desc": "Building new features that make mosque administrators' work even easier."
+      },
+      {
+        "title": "User Support",
+        "desc": "A support team ready to help every mosque use the platform effectively."
+      }
     ],
     "comingSoonTitle": "Coming Soon",
     "comingSoonDesc": "Online infaq transfer feature is under development. Look forward to easy donations directly through the marbot.app platform."
+  },
+  "download": {
+    "badge": "Android app",
+    "title": "marbot in your pocket",
+    "subtitle": "Record finance, ZISWAF, Qurban and events straight from your phone. Built for mosque committees, in English and Indonesian.",
+    "points": {
+      "bilingual": "Switch between English and Indonesian anytime, right from the login screen",
+      "offline": "Clear messages on weak signal: your form is never lost",
+      "secure": "Every staff member only sees the modules the chairman allows"
+    },
+    "cta": "Download APK",
+    "meta": "Version {{version}} · Android 7+ · ~65 MB",
+    "howTitle": "How to install",
+    "how": [
+      "Tap \"Download APK\" on your Android phone",
+      "Open the downloaded file and allow \"Install unknown apps\" if asked",
+      "Open marbot and sign in with Google"
+    ],
+    "shotHome": "marbot home screen",
+    "shotLogin": "marbot login screen with language switch"
   }
 }

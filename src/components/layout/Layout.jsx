@@ -5,12 +5,17 @@ import Header from "./Header";
 import Footer from "./Footer";
 
 export default function Layout() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const { i18n } = useTranslation();
 
+  // Scroll to an in-page anchor (e.g. /#download) after navigation, else to top.
   useEffect(() => {
+    if (hash) {
+      const el = document.getElementById(hash.slice(1));
+      if (el) { el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    }
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, hash]);
 
   useEffect(() => {
     document.documentElement.lang = i18n.language === "id" ? "id" : "en";
