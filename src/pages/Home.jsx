@@ -17,6 +17,7 @@ import Infaq from "../components/home/Infaq";
 import Gallery from "../components/home/Gallery";
 import DownloadApp from "../components/home/DownloadApp";
 import DemoVideo from "../components/home/DemoVideo";
+import MosqueNetwork from "../components/home/MosqueNetwork";
 
 const LOGIN_URL = "https://login.marbot.app";
 const REGISTER_URL = "https://marbot.app/register";
@@ -129,6 +130,9 @@ export default function Home() {
 
       {/* Demo video */}
       <DemoVideo />
+
+      {/* Mosque Network (Jaringan Masjid) */}
+      <MosqueNetwork />
 
       {/* Features */}
       <section className="bg-white py-20 sm:py-28">

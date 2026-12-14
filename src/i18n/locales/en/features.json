@@ -3,6 +3,17 @@
   "title": "Everything Mosque Administrators Need",
   "subtitle": "12 modules designed to cover every aspect of mosque management — from finances to congregation, all in one place.",
   "modules": {
+    "mosqueNetwork": {
+      "emoji": "🤝",
+      "title": "Mosque Network",
+      "desc": "Mosques see each other, ask for and offer help, and hold joint events. Anyone can find the nearest mosque to volunteer.",
+      "details": [
+        "Feed of nearby mosques: needs help, can help, joint events, news.",
+        "One-tap \"We can help\" plus WhatsApp and comments between mosques.",
+        "Public \"Find a mosque near me\" without an account.",
+        "Transparency card (rounded by default), moderation, opt-out anytime."
+      ]
+    },
     "dashboard": {
       "emoji": "📊",
       "title": "Dashboard",

@@ -235,8 +235,41 @@
   "demo": {
     "badge": "Video demo",
     "title": "Lihat marbot beraksi",
-    "subtitle": "Mencatat zakat fitrah, menyalurkan ke asnaf, buku kas, dashboard web untuk bendahara, dan hak akses pengurus, direkam langsung di HP dan laptop sungguhan.",
+    "subtitle": "Zakat fitrah, penyaluran ke asnaf, buku kas, dashboard web untuk bendahara, hak akses pengurus, dan Jaringan Masjid yang baru, semuanya direkam langsung di HP dan laptop sungguhan.",
     "play": "Putar video demo marbot",
-    "caption": "2:39 · Narasi bahasa Inggris dengan subtitle"
+    "caption": "3:55 · Narasi bahasa Inggris dengan subtitle"
+  },
+  "network": {
+    "badge": "Baru: Jaringan Masjid",
+    "title": "Masjid saling membantu",
+    "subtitle": "Ada masjid yang zakatnya berlebih, sementara masjid lain di dekatnya kekurangan. Dengan Jaringan Masjid, setiap masjid di marbot bisa saling melihat, mulai dari yang terdekat, dan saling membantu.",
+    "points": {
+      "ask": {
+        "title": "Minta atau tawarkan bantuan",
+        "desc": "Relawan, imam hafiz untuk tarawih, surplus zakat, pinjam 50 kursi: kirim dalam hitungan detik."
+      },
+      "respond": {
+        "title": "Tanggapi dengan satu sentuhan",
+        "desc": "\"Kami bisa bantu\", \"Kami berminat\" atau \"Kami ikut\", lalu lanjut lewat WhatsApp atau komentar."
+      },
+      "transparency": {
+        "title": "Kartu transparansi",
+        "desc": "Setiap masjid bisa menampilkan total zakat bulanannya, dibulatkan secara bawaan, agar umat tahu ke mana zakat tersalurkan."
+      },
+      "privacy": {
+        "title": "Aman sejak awal",
+        "desc": "Nomor HP dan NIK diblokir di kiriman, laporan masuk ke moderasi, dan setiap masjid bisa mematikan jaringan."
+      }
+    },
+    "publicBadge": "Semua orang bisa membantu",
+    "publicTitle": "Cari masjid terdekat, tanpa perlu akun",
+    "publicDesc": "Ingin jadi relawan Ramadhan ini? Lihat masjid di dekat Anda yang butuh bantuan, lalu hubungi atau langsung datang.",
+    "steps": [
+      "Buka Cari masjid, atau ketuk \"Cari masjid terdekat\" di aplikasi",
+      "Lihat masjid terdekat dan kebutuhannya",
+      "Kirim WhatsApp atau buka petunjuk arah, lalu datang membantu"
+    ],
+    "cta": "Cari masjid terdekat",
+    "optOut": "Setiap masjid di marbot otomatis bergabung dan bisa mematikannya kapan saja."
   }
 }

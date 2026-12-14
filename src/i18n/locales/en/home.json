@@ -235,8 +235,41 @@
   "demo": {
     "badge": "Demo video",
     "title": "See marbot in action",
-    "subtitle": "Recording zakat fitrah, distributing to the asnaf, the finance ledger, the web dashboard for the treasurer and staff permissions, all recorded live on a real phone and laptop.",
+    "subtitle": "Zakat fitrah, distribution to the asnaf, the finance ledger, the treasurer's web dashboard, staff permissions, and the new Mosque Network, all recorded live on a real phone and laptop.",
     "play": "Play the marbot demo video",
-    "caption": "2:39 · English narration with subtitles"
+    "caption": "3:55 · English narration with subtitles"
+  },
+  "network": {
+    "badge": "New: Mosque Network",
+    "title": "Mosques helping mosques",
+    "subtitle": "Some mosques collect more zakat than they can distribute, while others nearby struggle. With the Mosque Network, every mosque on marbot can see the others, nearest first, and help each other.",
+    "points": {
+      "ask": {
+        "title": "Ask for help or offer it",
+        "desc": "Volunteers, a hafiz imam for tarawih, surplus zakat, 50 chairs to lend: post it in seconds."
+      },
+      "respond": {
+        "title": "One-tap response",
+        "desc": "\"We can help\", \"We're interested\" or \"We'll join\", then talk directly on WhatsApp or in the comments."
+      },
+      "transparency": {
+        "title": "Transparency card",
+        "desc": "Each mosque can show its monthly zakat totals, rounded by default, so the community knows where zakat goes."
+      },
+      "privacy": {
+        "title": "Safe by design",
+        "desc": "Phone numbers and ID numbers are blocked in posts, reports go to moderation, and any mosque can turn the network off."
+      }
+    },
+    "publicBadge": "Anyone can help",
+    "publicTitle": "Find a mosque near you, no account needed",
+    "publicDesc": "Want to volunteer this Ramadan? See which mosques near you need help, then contact them or simply go there.",
+    "steps": [
+      "Open Find a mosque, or tap \"Find a mosque near me\" in the app",
+      "See the nearest mosques and what they need",
+      "Message them on WhatsApp or get directions, and go help"
+    ],
+    "cta": "Find a mosque near me",
+    "optOut": "Every mosque on marbot joins by default and can turn it off anytime."
   }
 }

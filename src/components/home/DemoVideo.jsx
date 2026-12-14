@@ -4,7 +4,7 @@ import { Play, PlayCircle } from "lucide-react";
 
 // Demo video on YouTube. Click-to-load: the page only shows the thumbnail;
 // the player (youtube-nocookie) loads after the visitor presses play.
-export const YT_ID = "2AazVkaeMes";
+export const YT_ID = "h_n93O3AhiM"; // marbot demo full (3:55, incl. Mosque Network)
 
 export default function DemoVideo() {
   const { t } = useTranslation("home");

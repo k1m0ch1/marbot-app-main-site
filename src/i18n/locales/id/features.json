@@ -5,6 +5,17 @@
   "ctaTitle": "Semua fitur, gratis.",
   "ctaSubtitle": "Tidak ada versi trial. Tidak ada fitur terkunci. Semua modul tersedia untuk setiap masjid.",
   "modules": {
+    "mosqueNetwork": {
+      "emoji": "🤝",
+      "title": "Jaringan Masjid",
+      "desc": "Masjid saling melihat, meminta dan menawarkan bantuan, serta mengadakan kegiatan bersama. Siapa pun bisa mencari masjid terdekat untuk jadi relawan.",
+      "details": [
+        "Linimasa masjid terdekat: butuh bantuan, bisa bantu, kegiatan bersama, kabar.",
+        "Satu sentuhan \"Kami bisa bantu\", plus WhatsApp dan komentar antar masjid.",
+        "\"Cari masjid terdekat\" untuk publik, tanpa akun.",
+        "Kartu transparansi (dibulatkan secara bawaan), moderasi, bisa dimatikan kapan saja."
+      ]
+    },
     "dashboard": {
       "emoji": "📊",
       "title": "Dashboard",
