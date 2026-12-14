@@ -139,57 +139,76 @@
   "gallery": {
     "badge": "Dokumentasi",
     "title": "Galeri Tampilan Aplikasi",
-    "subtitle": "Lihat bagaimana marbot.app membantu pengurus masjid mengelola administrasi dengan mudah dan rapi.",
+    "subtitle": "Semua fitur marbot, diambil langsung dari aplikasi dan dashboard web.",
     "tabWeb": "Dashboard Web",
     "tabMobile": "Aplikasi Mobile",
-    "items": [
-      {
-        "label": "Dashboard",
-        "desc": "Jamaah, arus kas bulanan dan saldo akun dalam satu layar"
-      },
-      {
-        "label": "Data Jamaah",
-        "desc": "Semua jamaah lengkap dengan status, alamat dan telepon"
-      },
-      {
-        "label": "Transaksi",
-        "desc": "Setiap pemasukan dan pengeluaran, lengkap dengan sumber dan kategori"
-      },
-      {
-        "label": "Ringkasan Bulanan",
-        "desc": "Pemasukan vs pengeluaran dan saldo akun per bulan"
-      },
-      {
-        "label": "ZISWAF",
-        "desc": "Zakat, infaq, sedekah dan wakaf per donatur dan jenis"
-      }
-    ],
-    "mobileItems": [
-      {
-        "label": "Beranda",
-        "desc": "Saldo, kegiatan mendatang dan jamaah terbaru"
-      },
-      {
-        "label": "Jamaah",
-        "desc": "Cari dan filter jamaah dalam satu sentuhan"
-      },
-      {
-        "label": "Keuangan",
-        "desc": "Saldo bersih dan akun dengan nominal lengkap"
-      },
-      {
-        "label": "ZISWAF",
-        "desc": "Terkumpul, tersalurkan dan sisa dalam sekilas"
-      },
-      {
-        "label": "Qurban",
-        "desc": "Peserta, hewan dan distribusi untuk Idul Adha"
-      }
-    ],
     "followInstagram": "Ikuti @marbot.app di Instagram",
     "tryDashboard": "Coba Dashboard Sekarang",
     "uploadQuestion": "Masjid Anda sudah menggunakan marbot.app?",
-    "uploadDesc": "Kirim foto/screenshot ke WhatsApp kami dan kami akan tampilkan di sini."
+    "uploadDesc": "Kirim foto/screenshot ke WhatsApp kami dan kami akan tampilkan di sini.",
+    "shots": {
+      "home": {
+        "label": "Beranda",
+        "desc": "Saldo, arus kas bulanan, kegiatan mendatang dan jamaah terbaru"
+      },
+      "dashboard": {
+        "label": "Dashboard",
+        "desc": "Jamaah, pemasukan dan pengeluaran bulanan, saldo akun dan grafik 6 bulan"
+      },
+      "members": {
+        "label": "Data Jamaah",
+        "desc": "Semua jamaah lengkap dengan status dan kontak, bisa dicari dan difilter"
+      },
+      "finance": {
+        "label": "Transaksi",
+        "desc": "Setiap pemasukan dan pengeluaran dengan nominal lengkap, per akun dan kategori"
+      },
+      "finance-summary": {
+        "label": "Ringkasan bulanan",
+        "desc": "Pemasukan vs pengeluaran dan saldo akun untuk bulan apa pun"
+      },
+      "accounts": {
+        "label": "Akun",
+        "desc": "Saldo kas, bank dan QRIS dalam satu tempat"
+      },
+      "ziswaf": {
+        "label": "ZISWAF",
+        "desc": "Zakat, infaq, sedekah dan wakaf per donatur, plus penyaluran ke asnaf"
+      },
+      "ziswaf-summary": {
+        "label": "Ringkasan ZISWAF",
+        "desc": "Terkumpul vs tersalurkan per jenis, setiap bulan"
+      },
+      "events": {
+        "label": "Kegiatan",
+        "desc": "Rencanakan kegiatan dan kajian, bagikan ke WhatsApp"
+      },
+      "qurban": {
+        "label": "Qurban",
+        "desc": "Peserta, pembayaran, hewan dan distribusi daging"
+      },
+      "inventory": {
+        "label": "Inventaris",
+        "desc": "Setiap aset lengkap dengan kondisi dan lokasinya"
+      },
+      "tasks": {
+        "label": "Tugas",
+        "desc": "Bagi pekerjaan antar pengurus, dengan tenggat dan prioritas"
+      },
+      "network": {
+        "label": "Jaringan Masjid",
+        "desc": "Masjid saling meminta dan menawarkan bantuan, serta kegiatan bersama"
+      },
+      "staff": {
+        "label": "Pengurus & hak akses",
+        "desc": "Ketua menentukan modul apa saja yang bisa dilihat tiap relawan"
+      },
+      "more": {
+        "label": "Lebih & bahasa",
+        "desc": "Semua modul, pengaturan dan pilihan Bahasa Indonesia / English"
+      }
+    },
+    "hint": "{{count}} tangkapan layar · klik gambar, lalu gunakan tombol panah atau tombol ← →"
   },
   "infaq": {
     "arabicQuote": "وَأَنفِقُوا فِي سَبِيلِ اللَّهِ",

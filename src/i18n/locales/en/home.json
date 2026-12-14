@@ -139,57 +139,76 @@
   "gallery": {
     "badge": "Documentation",
     "title": "App Screenshot Gallery",
-    "subtitle": "See how marbot.app helps mosque administrators manage their work easily and neatly.",
+    "subtitle": "Every feature of marbot, recorded on the live app and web dashboard.",
     "tabWeb": "Web Dashboard",
     "tabMobile": "Mobile App",
-    "items": [
-      {
-        "label": "Dashboard",
-        "desc": "Members, monthly cash flow and account balances at a glance"
-      },
-      {
-        "label": "Congregation",
-        "desc": "Every member with status, address and phone, searchable"
-      },
-      {
-        "label": "Transactions",
-        "desc": "Every income and expense, with source and category"
-      },
-      {
-        "label": "Monthly Summary",
-        "desc": "Income vs expense and account balances per month"
-      },
-      {
-        "label": "ZISWAF",
-        "desc": "Zakat, infaq, sedekah and waqf per donor and type"
-      }
-    ],
-    "mobileItems": [
-      {
-        "label": "Home",
-        "desc": "Balance, upcoming events and newest members"
-      },
-      {
-        "label": "Congregation",
-        "desc": "Search and filter members in one tap"
-      },
-      {
-        "label": "Finance",
-        "desc": "Net balance and accounts in full amounts"
-      },
-      {
-        "label": "ZISWAF",
-        "desc": "Collected, distributed and remaining at a glance"
-      },
-      {
-        "label": "Qurban",
-        "desc": "Participants, animals and distribution for Eid al-Adha"
-      }
-    ],
     "followInstagram": "Follow @marbot.app on Instagram",
     "tryDashboard": "Try Dashboard Now",
     "uploadQuestion": "Is your mosque already using marbot.app?",
-    "uploadDesc": "Send photos/screenshots to our WhatsApp and we will feature them here."
+    "uploadDesc": "Send photos/screenshots to our WhatsApp and we will feature them here.",
+    "shots": {
+      "home": {
+        "label": "Home",
+        "desc": "Balance, monthly cash flow, upcoming events and newest members"
+      },
+      "dashboard": {
+        "label": "Dashboard",
+        "desc": "Members, monthly income and expense, account balances and a 6-month chart"
+      },
+      "members": {
+        "label": "Congregation",
+        "desc": "Every member with status and contact, searchable and filterable"
+      },
+      "finance": {
+        "label": "Transactions",
+        "desc": "Every income and expense in full amounts, by account and category"
+      },
+      "finance-summary": {
+        "label": "Monthly summary",
+        "desc": "Income vs expense and account balances for any month"
+      },
+      "accounts": {
+        "label": "Accounts",
+        "desc": "Cash box, bank and QRIS balances in one place"
+      },
+      "ziswaf": {
+        "label": "ZISWAF",
+        "desc": "Zakat, infaq, sedekah and waqf per donor, plus distributions to the asnaf"
+      },
+      "ziswaf-summary": {
+        "label": "ZISWAF summary",
+        "desc": "Collected vs distributed per type, every month"
+      },
+      "events": {
+        "label": "Events",
+        "desc": "Plan events and study circles, share them to WhatsApp"
+      },
+      "qurban": {
+        "label": "Qurban",
+        "desc": "Participants, payments, animals and meat distribution"
+      },
+      "inventory": {
+        "label": "Inventory",
+        "desc": "Every asset with its condition and location"
+      },
+      "tasks": {
+        "label": "Tasks",
+        "desc": "Divide the work among the committee, with due dates and priorities"
+      },
+      "network": {
+        "label": "Mosque Network",
+        "desc": "Mosques ask for and offer help, and hold joint events"
+      },
+      "staff": {
+        "label": "Staff & permissions",
+        "desc": "The chairman decides which modules each volunteer can see"
+      },
+      "more": {
+        "label": "More & language",
+        "desc": "All modules, settings and the Indonesian / English switch"
+      }
+    },
+    "hint": "{{count}} screenshots · click any image, then use the arrows or ← → keys"
   },
   "infaq": {
     "arabicQuote": "وَأَنفِقُوا فِي سَبِيلِ اللَّهِ",
