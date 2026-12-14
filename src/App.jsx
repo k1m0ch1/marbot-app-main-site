@@ -14,6 +14,7 @@ import Review from "./pages/Review";
 import Register from "./pages/Register";
 import NotFound from "./pages/NotFound";
 import Infaq from "./pages/Infaq";
+import { MosqueList, MosqueDetail } from "./pages/Mosques";
 
 export default function App() {
   return (
@@ -33,6 +34,9 @@ export default function App() {
           <Route path="faq" element={<FAQ />} />
           <Route path="register" element={<Register />} />
           <Route path="infaq" element={<Infaq />} />
+          <Route path="mosques" element={<MosqueList />} />
+          <Route path="mosques/:slug" element={<MosqueDetail />} />
+          <Route path="masjid" element={<Navigate to="/mosques" replace />} />
           {/* Redirect old Indonesian slugs */}
           <Route path="fitur" element={<Navigate to="/features" replace />} />
           <Route path="tentang" element={<Navigate to="/about" replace />} />

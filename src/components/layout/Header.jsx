@@ -28,6 +28,7 @@ export default function Header() {
 
   const navLinks = [
     { to: "/features", label: t("nav.features") },
+    { to: "/mosques", label: t("nav.mosques") },
     { to: "/#download", label: t("nav.download") },
     { to: "/about", label: t("nav.about") },
     { to: "/contact", label: t("nav.contact") },

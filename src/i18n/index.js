@@ -30,6 +30,8 @@ import enInfaq from "./locales/en/infaq.json";
 import idInfaq from "./locales/id/infaq.json";
 import enNotFound from "./locales/en/notFound.json";
 import idNotFound from "./locales/id/notFound.json";
+import enMosques from "./locales/en/mosques.json";
+import idMosques from "./locales/id/mosques.json";
 
 i18n
   .use(LanguageDetector)
@@ -38,7 +40,7 @@ i18n
     fallbackLng: "id",
     ns: [
       "common", "home", "features", "about", "contact", "review", "infaq",
-      "blog", "docs", "faq", "privacy", "terms", "register", "notFound",
+      "blog", "docs", "faq", "privacy", "terms", "register", "notFound", "mosques",
     ],
     defaultNS: "common",
     resources: {
@@ -47,14 +49,14 @@ i18n
         about: enAbout, contact: enContact, review: enReview,
         blog: enBlog, docs: enDocs, faq: enFaq, privacy: enPrivacy,
         terms: enTerms, register: enRegister, notFound: enNotFound,
-        infaq: enInfaq,
+        infaq: enInfaq, mosques: enMosques,
       },
       id: {
         common: idCommon, home: idHome, features: idFeatures,
         about: idAbout, contact: idContact, review: idReview,
         blog: idBlog, docs: idDocs, faq: idFaq, privacy: idPrivacy,
         terms: idTerms, register: idRegister, notFound: idNotFound,
-        infaq: idInfaq,
+        infaq: idInfaq, mosques: idMosques,
       },
     },
     interpolation: { escapeValue: false },
