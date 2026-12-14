@@ -4,7 +4,7 @@ import { Download, Smartphone, Languages, ShieldCheck, WifiOff } from "lucide-re
 // Public APK on Cloudflare R2 (the GitHub repo is private). Link the immutable,
 // versioned file: a new release = a new URL, so the CDN can never serve a stale
 // build (marbot-latest.apk is kept for old links). Bump both on every release.
-export const APK_VERSION = "0.7.1";
+export const APK_VERSION = "0.8.1";
 export const APK_URL = `https://assets.marbot.app/apk/marbot-${APK_VERSION}.apk`;
 
 const points = [
